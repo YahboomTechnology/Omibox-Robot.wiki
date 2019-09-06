@@ -21,7 +21,7 @@ This is a programmable robot with a unique box shape, the size is about 100mm*87
 
 # Download Method
 
-
+![](http://r.photo.store.qq.com/psb?/V12aIGgQ3D78BF/cuvfDRW62HcEA2SaJBIo8zO5JUrYvqloJdVqdMIVmIw!/r/dL4AAAAAAAAA)
 
 # Please Contact Us
 If you have any problem when using our robot after checking the tutorial, please contact us.
